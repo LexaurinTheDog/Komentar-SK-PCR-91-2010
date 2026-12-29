@@ -36,7 +36,7 @@ Komentár sa týka znenia účinného od 1. 6. 2026. Paragrafy, ktoré sa v kons
 
 ## Metóda
 
-Doslovné znenie každej jednotky bolo prevzaté strojovo z oficiálneho portálu Slov-Lex vrátane poznámok pod čiarou, bez skracovania a ručných úprav; integrita zdroja je overená kontrolným súčtom. Výklad vznikol bez využitia komerčných právnych databáz a opiera sa o text zákona, jeho vnútorné odkazy a systematické súvislosti. Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou. **Judikatúra nie je súčasťou tejto verzie komentára.** Príklady vo výklade sú fiktívne.
+Doslovné znenie každej jednotky bolo prevzaté strojovo z oficiálneho portálu Slov-Lex vrátane poznámok pod čiarou, bez skracovania a ručných úprav; integrita zdroja je overená kontrolným súčtom. Výklad vznikol bez využitia komerčných právnych databáz a opiera sa o text zákona, jeho vnútorné odkazy a systematické súvislosti. Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Príklady vo výklade sú fiktívne.
 
 ## Licencia
 

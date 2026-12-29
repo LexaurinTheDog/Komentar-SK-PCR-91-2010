@@ -36,6 +36,14 @@ Ustanovenie § 2 obsahuje štyri legálne definície, ktoré platia len „na ú
 
 **Písmeno d)** je pre aplikáciu zákona najdôležitejšie. Prenocovaním sa rozumie prenocovanie fyzickej osoby v zariadení prevádzkovanom subjektom poskytujúcim služby prechodného ubytovania, za ktoré bola obci odvedená miestna daň za ubytovanie. Rozhodujúce je teda prepojenie na daňovú evidenciu obce: prenocovanie, za ktoré daň odvedená nebola (napríklad z dôvodu oslobodenia), sa na účely zákona nezapočítava. Na tento pojem nadväzujú prahy pre založenie oblastnej organizácie (§ 14 ods. 1), doklad pri registrácii (§ 24 ods. 2) a informačná povinnosť členskej obce (§ 22 ods. 3 písm. f).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/69/2025](https://obcan.justice.sk/content/public/item/8c1dd527-609f-48f8-8907-a1024597eb0b) — 25. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-69-2025.md)
+  > „V súvislosti s pojmom „ubytovanie“, ktorý je použitý tak v § 152a Zákonníka práce, ako aj v legálnej definícii „prenocovania“ v zákone č. 91/2010 Z.z., je potrebné odkázať na relevantné ustanovenia Občianskeho zákonníka, ktorý v § 754 a nasl. upravuje zmluvu o ubytovaní, predmet ktorej spočíva v poskytnutí prechodného ubytovania, ktoré je spojené s určitými nevyhnutnými službami, prípadne na základe osobitnej dohody aj s ďalšou službou.“
+  >
+  > „Prechodné ubytovanie sa poskytuje v zariadeniach na to určených. Občiansky zákonník uvádza hotely, nocľahárne, ubytovne a iné zariadenia. Vzhľadom na to, že tzv. iné zariadenia nie sú bližšie špecifikované, možno sem zahrnúť aj celý rad iných zariadení, akými sú vysokoškolské a stredoškolské internáty, sanatóriá a ubytovne v kúpeľoch, podnikové rekreačné zariadenia, kempingy, rekreačné chaty, časti súkromných domov a časti bytov, pokiaľ v nich ich vlastníci poskytujú iným osobám prechodné ubytovanie.“
+  *Poznámka:* NSS SR vykladá pojmy „prenocovanie“ a „ubytovanie“ v § 152a Zákonníka práce (rekreačný príspevok) v súlade s legálnou definíciou podľa § 2 písm. d) tohto zákona a s § 754 a nasl. Občianskeho zákonníka.
+
 #### Pôsobnosť právnických osôb v cestovnom ruchu
 
 ### § 3
